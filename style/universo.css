@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: roboto, sans-serif;
+}
+
+body {
+    background-image: url(../assets/universo-imagens/mountains-universe-1.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    height: 100vh;
+}
+
+header{
+    display:flex;
+    padding: 40px 72px;
+    gap: 40px;
+    align-items: center;
+
+    ul{
+        list-style: none;
+        display: flex;
+        gap: 44px;
+
+        a{
+            font-size: 22px;
+            color: #e1e1e1;
+            text-decoration: none;
+            
+        }
+
+        .ativa {
+              font-weight: 700;
+              color: #FFF;
+        }
+    }
+}
